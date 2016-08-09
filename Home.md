@@ -1,6 +1,6 @@
 Welcome to the vHomeLibrary wiki!
 
-Backlog,
+*    Backlog,
 1. [Aaron]   location service (gps locating, searching, sorting by distance);
 2. [Lanying] ChatInApp between memebers;
 3. [Zhang]Cache management(pics, data, etc);
