@@ -11,3 +11,4 @@ Backlog,
 8. [Lei]store star rank management;
 9. []book coin management;
 10. []book catagory management  
+11. [yang] http client replacement;
